@@ -74,22 +74,6 @@ También está `informe_factura_ejemplo_3_*.png` como muestra del informe y de l
 - Los porcentajes mostrados (IEE 5,1126 %, IVA 21 %) son los generales desde junio de 2026; el porcentaje válido es el que aparece impreso en TU factura.
 - Esto no es asesoramiento fiscal ni económico: es una herramienta educativa del blog Ingeniero Menargues.
 
-## 🐛 Publicarlo en tu GitHub (paso a paso)
-
-1. Crea la cuenta (si no la tienes) y pulsa **New repository**: nombre `analizador-factura-luz`, público, sin README inicial.
-2. En tu ordenador, dentro de esta carpeta:
-
-```bash
-git init
-git add .
-git commit -m "Analizador de facturas eléctricas v1.0"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/analizador-factura-luz.git
-git push -u origin main
-```
-
-3. En la web del repo: **Settings → nombre y descripción** (usa la del README), y en **About** pon el enlace del blog.
-4. Para que sea "instalable" fácilmente, ya tienes `requirements.txt`. Si quieres, añade después un release (Releases → Draft a new release).
 
 ## 📜 Licencia
 
